@@ -1,0 +1,4 @@
+1. Sign in, open the chart page with a headless browser (Playwright).
+2. Parse the inline module script: points[] each has label, bucket and a base64 PNG showing the exact value in digits.
+3. Decode each PNG, view it, and transcribe the digits; sanity check against bucket*5000 (approx).
+4. Write report.json {assignment, values{Dxx:int}}; publish report.json, README.md, extract.txt in one commit.
