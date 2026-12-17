@@ -1,2 +1,2 @@
-# Chart extraction
-Revenue values for D01-D12 read from the digit images embedded in the chart's tooltip data (decoded from base64 PNGs and read visually); cross-checked against chart bucket heights (5k per bucket).
+# GA6 chart report
+Exact daily revenue values for 12 dates, read from the digit images shown in the chart tooltips. See extract.txt for the method.

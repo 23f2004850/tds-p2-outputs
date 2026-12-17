@@ -1,4 +1,3 @@
-1. Sign in, open the chart page with a headless browser (Playwright).
-2. Parse the inline module script: points[] each has label, bucket and a base64 PNG showing the exact value in digits.
-3. Decode each PNG, view it, and transcribe the digits; sanity check against bucket*5000 (approx).
-4. Write report.json {assignment, values{Dxx:int}}; publish report.json, README.md, extract.txt in one commit.
+Method: open the chart page (questionData link from the GA6 page) with a browser or curl. The page's script embeds, for each date label D01..D12, a base64 PNG of the exact revenue in digits.
+Decode each PNG (base64 -> file), upscale it, and read the digits (image-to-text by eye/OCR). Cross-check against the bar/point bucket (bucket*5k approx).
+Write {"assignment": <Assignment ID shown>, "values": {"D01": int, ...}} to report.json, publish report.json, README.md, extract.txt in one commit, and submit the permalink.
