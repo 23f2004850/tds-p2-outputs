@@ -1,2 +1,2 @@
 # GA6 chart report
-Exact daily revenue values for 12 dates, read from the digit images shown in the chart tooltips. See extract.txt for the method.
+Exact revenue values read from the base64 PNG digit images embedded in the chart page.

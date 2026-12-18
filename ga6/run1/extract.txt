@@ -1,3 +1,1 @@
-Method: open the chart page (questionData link from the GA6 page) with a browser or curl. The page's script embeds, for each date label D01..D12, a base64 PNG of the exact revenue in digits.
-Decode each PNG (base64 -> file), upscale it, and read the digits (image-to-text by eye/OCR). Cross-check against the bar/point bucket (bucket*5k approx).
-Write {"assignment": <Assignment ID shown>, "values": {"D01": int, ...}} to report.json, publish report.json, README.md, extract.txt in one commit, and submit the permalink.
+Instructions: fetch the chart page (questionData URL) with the signed-in session, parse the JS `points` array, base64-decode each point's PNG (digit image, 5 digits at 96x33 px), read the digits (upscale and view), and map D01..D12 to integers. Assignment ID is shown on the page. Write report.json {assignment, values}.
